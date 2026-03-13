@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data & artifacts (generated at runtime)
+data/
+*.npz
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model cache (too large for git)
+backend/app/ml/*.joblib
+backend/app/ml/*.pkl
+
+# Logs
+*.log
+
+# Uploaded videos & extracted features
+backend/data/
+
+# ai_video reference project (not part of demo)
+ai_video_260215/
+
+# Temporary scripts
+_extract.py
